@@ -6,7 +6,7 @@ import { avatars, images } from './images.js'
 export const homeDefaults = {
   cohortBanner: 'October cohorts now enrolling',
   heroImage: images.hero,
-  heroImageAlt: 'Learners collaborating on a design project',
+  heroImageAlt: 'Vismayam College convocation: graduates in caps and gowns with faculty',
   heroAvatars: [avatars.a, avatars.b, avatars.c, avatars.d],
   heroRating: '4.9/5',
   heroRatingLabel: 'from 8,000+ happy learners',

@@ -15,16 +15,16 @@ export const site = {
   },
   tagline:
     'Practical online learning for ambitious people. Build job-ready skills with expert mentors and a community that keeps you moving.',
-  phone: '+91 800 555 0199',
-  phoneHref: 'tel:+918005550199',
-  whatsappHref: 'https://wa.me/918005550199',
+  phone: '+91 93872 37314',
+  phoneHref: 'tel:+919387237314',
+  whatsappHref: 'https://wa.me/919387237314',
   email: 'hello@vismayamcollege.com',
   hours: 'Mon–Sat, 9:00–18:00',
   hoursLong: '9:00 – 18:00 IST',
   socials: {
-    instagram: 'https://instagram.com/',
-    linkedin: 'https://linkedin.com/',
-    youtube: 'https://youtube.com/',
+    instagram: 'https://www.instagram.com/vismayamcollegeofartandmedia/',
+    linkedin: 'https://www.linkedin.com/company/vismayam-college-calicut',
+    youtube: 'https://www.youtube.com/@vismayamcollege',
   },
 }
 
