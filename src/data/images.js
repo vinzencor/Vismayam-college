@@ -4,7 +4,8 @@ const unsplash = (id, w = 1200, h) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}${h ? `&h=${h}` : ''}&q=75`
 
 export const images = {
-  hero: unsplash('1522202176988-66273c2fd55f', 1400, 1240),
+  // Own photo, served from public/images (a plain path so the seed script can store it too).
+  hero: '/images/convocation.jpg',
   testimonial: unsplash('1573496359142-b8d87734a5a2', 1100, 1200),
   coursesHero: unsplash('1524178232363-1fb2b075b655', 1200),
 }
