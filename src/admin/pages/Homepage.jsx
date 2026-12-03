@@ -89,7 +89,7 @@ export default function Homepage() {
         <div className="a-grid">
           <ImageField
             label="Main hero image"
-            hint="Large photo on the right of the hero. Portrait-ish, about 1400×1240."
+            hint="Full-screen photo behind the hero text. Landscape, at least 1920×1080. Leave empty to use the default photo."
             value={content.heroImage}
             onChange={set('heroImage')}
             folder="home"
