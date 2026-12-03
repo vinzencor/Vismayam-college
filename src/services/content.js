@@ -9,7 +9,13 @@ export async function getHomeContent() {
   const { data, error } = await supabase.from('site_settings').select('value').eq('id', 'home').maybeSingle()
   if (error) console.warn('[content] Could not load homepage content:', error.message)
   const value = data?.value ?? {}
-  return { ...homeDefaults, ...value, liveClass: { ...homeDefaults.liveClass, ...value.liveClass } }
+  const content = { ...homeDefaults, ...value, liveClass: { ...homeDefaults.liveClass, ...value.liveClass } }
+  // The hero needs a photo: if it was cleared in the admin, use the default one and its description.
+  if (!value.heroImage) {
+    content.heroImage = homeDefaults.heroImage
+    content.heroImageAlt = homeDefaults.heroImageAlt
+  }
+  return content
 }
 
 export async function getTestimonials() {

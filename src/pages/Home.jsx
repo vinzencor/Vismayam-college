@@ -117,8 +117,18 @@ export default function Home() {
   return (
     <>
       {/* ---------- Hero ---------- */}
-      <section className="home-hero bg-blush">
-        <div className="container home-hero__grid">
+      <section className="home-hero">
+        <div className="home-hero__media">
+          <Img
+            src={img(content.heroImage)}
+            alt={content.heroImageAlt}
+            className="home-hero__img"
+            eager
+            fetchPriority="high"
+          />
+        </div>
+
+        <div className="container home-hero__inner">
           <div className="home-hero__copy">
             <span className="chip home-hero__chip">
               <span className="pulse-dot" aria-hidden="true" />
@@ -135,7 +145,7 @@ export default function Home() {
               <Link to="/courses" className="btn btn--primary">
                 Explore all courses <ArrowRight size={18} />
               </Link>
-              <Link to="/contact" className="btn btn--outline">
+              <Link to="/contact" className="btn btn--ghost-light">
                 Talk to an advisor
               </Link>
             </div>
@@ -154,8 +164,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="home-hero__visual">
-            <Img src={img(content.heroImage)} alt={content.heroImageAlt} className="home-hero__img" eager />
+          <div className="home-hero__aside">
             {content.completionBadge && (
               <span className="home-hero__badge">
                 <CircleCheck size={18} /> {content.completionBadge}
